@@ -15,6 +15,7 @@ Olympic/ExtremeLow
 Olympic/AdaptiveKernel
 ![oa](https://cloud.githubusercontent.com/assets/26194428/23585108/9e2ede06-01af-11e7-8c08-6c54eb72a138.jpg)
 Autoforecast/AdaptiveKernel
+
 ---
 [↑ 返回上级](cyc_home)
 
