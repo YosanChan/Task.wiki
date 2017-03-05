@@ -10,8 +10,11 @@
 
 ![56e58picau9_1024](https://cloud.githubusercontent.com/assets/13656365/23585067/69c62cba-01ae-11e7-8954-cfbbd77d0bbc.jpg)
 ![oe](https://cloud.githubusercontent.com/assets/26194428/23585106/8f06855a-01af-11e7-83ec-d3b5ec014ffd.jpg)
+Olympic/ExtremeLow
 ![aa](https://cloud.githubusercontent.com/assets/26194428/23585107/9de68b4c-01af-11e7-8018-3eeda28fdbaf.jpg)
+Olympic/AdaptiveKernel
 ![oa](https://cloud.githubusercontent.com/assets/26194428/23585108/9e2ede06-01af-11e7-8c08-6c54eb72a138.jpg)
+Autoforecast/AdaptiveKernel
 ---
 [↑ 返回上级](cyc_home)
 
