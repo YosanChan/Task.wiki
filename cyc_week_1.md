@@ -9,7 +9,7 @@
 ---
 
 // TODO:
-![Olympic/ExtremeLow](http://photo.163.com/woodencyc/#m=2&aid=308691050&pid=9761430572)
+
 ---
 [↑ 返回上级](cyc_home)
 
