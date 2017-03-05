@@ -8,8 +8,7 @@
 
 ---
 
-// TODO:
-![](http://photo.163.com/woodencyc/#m=2&aid=308691050&pid=9761430572)
+![56e58picau9_1024](https://cloud.githubusercontent.com/assets/13656365/23585067/69c62cba-01ae-11e7-8954-cfbbd77d0bbc.jpg)
 ---
 [↑ 返回上级](cyc_home)
 
