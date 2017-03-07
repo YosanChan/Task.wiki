@@ -16,6 +16,10 @@
 - Autoforecast+AdaptiveKernel
 ![oa](https://cloud.githubusercontent.com/assets/26194428/23585108/9e2ede06-01af-11e7-8c08-6c54eb72a138.jpg)
 
+调研任务：文献查找阅读总结
+[文献总结.docx](https://github.com/YosanChan/Task/files/823598/default.docx)
+
+
 
 ---
 [↑ 返回上级](cyc_home)
