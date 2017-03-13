@@ -9,10 +9,10 @@
 
 // TODO:
 
-选择时间预测模型：
-- AdaptiveKernelDensityChangePointDetector
-- KSigmaModel
+选择时间序列预测模型：
+- OlympicModel
+- DoubleExponentialSmoothingModel
 
 选择异常检测模型：
-- OlympicModel
-- MultipleLinearRegressionModel
+- AdaptiveKernelDensityChangePointDetector
+- KSigmaModel
