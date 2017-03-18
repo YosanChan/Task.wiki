@@ -27,4 +27,5 @@ OlympicModel流程
 
 霍尔特模型流程（未完）
 ![gamma](https://cloud.githubusercontent.com/assets/26194428/24072329/bf531fae-0c20-11e7-90bf-82397ecac471.jpg)
-![mid](https://cloud.githubusercontent.com/assets/26194428/24072328/bf52d8c8-0c20-11e7-9c71-cf184dd881e5.jpg)
+![mid](https://cloud.githubusercontent.com/assets/26194428/24072430/90daa416-0c21-11e7-9661-38b2bd9c44ca.jpg)
+
