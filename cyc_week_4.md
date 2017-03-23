@@ -8,3 +8,5 @@
 KsigmaModel模型流程：
 
 ![ksigmamodel](https://cloud.githubusercontent.com/assets/26194428/24205215/b9709980-0f55-11e7-907f-9d5c870c0d1a.jpg)
+
+核密度模型流程（部分）：
